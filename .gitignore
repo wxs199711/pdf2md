@@ -1,0 +1,15 @@
+# 本地虚拟环境：MinerU 装在这里，体积数 GB，切勿提交
+.venv/
+
+# 转换结果与本地测试样例
+output/
+示例.pdf
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 日志与临时文件
+*.log
+*.tmp
